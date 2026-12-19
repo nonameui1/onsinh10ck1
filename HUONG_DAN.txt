@@ -1,0 +1,19 @@
+WEBSITE ÔN TẬP SINH HỌC
+
+1. Mở index.html để chạy thử, hoặc mở thư mục này bằng VS Code và chạy Live Server.
+2. Để đưa lên Netlify: giải nén ZIP, kéo toàn bộ nội dung thư mục su10_quiz_sinh_hoc (hoặc thư mục đã giải nén) vào Netlify Drop.
+3. Website có 4 bài:
+   - Bài 3: Các cấp độ tổ chức của thế giới sống
+   - Bài 5: Các phân tử sinh học
+   - Bài 8: Tế bào nhân thực
+   - Bài 10: Trao đổi chất qua màng tế bào
+4. Dữ liệu gồm 74 câu trắc nghiệm, 16 câu đúng-sai và 24 câu trả lời ngắn.
+5. Đáp án trắc nghiệm/đúng-sai được lấy theo phần gạch chân trong file Word. Với câu trả lời ngắn, dùng dòng "Đáp án" trong tài liệu. Một câu trắc nghiệm không có đáp án gạch chân trong tài liệu sẽ không được tính điểm.
+6. Hình ảnh gốc trong tài liệu được giữ lại ở các câu có hình. Những câu không có hình minh họa trong file sẽ hiển thị nội dung dạng chữ, không tự thêm hình không liên quan.
+7. Mở ảnh trong câu hỏi để xem phóng to.
+
+
+CHỨC NĂNG TRỘN CÂU HỎI
+- Tích chọn “Trộn câu hỏi ngẫu nhiên” ở thanh công cụ để xáo trộn thứ tự câu hỏi trong phạm vi bộ lọc hiện tại.
+- Bỏ tích để trở về thứ tự câu hỏi trong đề cương.
+- Khi bật/tắt trộn hoặc thay đổi bộ lọc, lượt làm bài được bắt đầu lại; hình ảnh và đáp án vẫn gắn đúng với từng câu hỏi.
