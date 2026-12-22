@@ -562,11 +562,11 @@ window.QUIZ_DATA = [
     "statements": [
       {
         "text": "Mô là tập hợp các tế bào có cùng chức năng.",
-        "answer": false
+        "answer": true
       },
       {
         "text": "Cơ quan là tập hợp các mô cùng thực hiện một chức năng nhất định.",
-        "answer": false
+        "answer": true
       },
       {
         "text": "Quần thể là tập hợp các cá thể khác loài phân bố trong một khu vực nhất định.",
@@ -587,7 +587,7 @@ window.QUIZ_DATA = [
     "statements": [
       {
         "text": "Khi trời nóng thì người đổ mồ hôi.",
-        "answer": false
+        "answer": true
       },
       {
         "text": "Hệ thần kinh ở động vật được cấu tạo từ các noron.",
@@ -595,7 +595,7 @@ window.QUIZ_DATA = [
       },
       {
         "text": "Thực vật thực hiện quá trình hô hấp lấy khí O2 và thải khí CO2.",
-        "answer": false
+        "answer": true
       },
       {
         "text": "Sinh vật có hoạt động sinh sản khi đủ tuổi chín sinh lí.",
@@ -612,11 +612,11 @@ window.QUIZ_DATA = [
     "statements": [
       {
         "text": "Liên tục tiến hoá.",
-        "answer": false
+        "answer": true
       },
       {
         "text": "Tổ chức theo nguyên tắc thứ bậc.",
-        "answer": false
+        "answer": true
       },
       {
         "text": "Là một hệ thống kín.",
@@ -624,7 +624,7 @@ window.QUIZ_DATA = [
       },
       {
         "text": "Có khả năng tự điều chỉnh.",
-        "answer": false
+        "answer": true
       }
     ]
   },
@@ -637,11 +637,11 @@ window.QUIZ_DATA = [
     "statements": [
       {
         "text": "Tổ chức theo nguyên tắc thứ bậc.",
-        "answer": false
+        "answer": true
       },
       {
         "text": "Liên tục tiến hóa.",
-        "answer": false
+        "answer": true
       },
       {
         "text": "Là hệ kín, có tính ổn định và bền vững.",
@@ -649,7 +649,7 @@ window.QUIZ_DATA = [
       },
       {
         "text": "Có khả năng cảm ứng và vận động.",
-        "answer": false
+        "answer": true
       }
     ]
   },
@@ -659,7 +659,7 @@ window.QUIZ_DATA = [
     "type": "short",
     "question": "Câu 1: Cho các đặc điểm sau thì có bao nhiêu đặc điểm của các cấp độ tổ chức sống cơ bản?",
     "images": [],
-    "answer": "5 (1,3,4,5,6)",
+    "answer": "5",
     "details": [
       "(1) Tổ chức theo nguyên tắc thứ bậc.",
       "(2) Là hệ kín, có tính bền vững và ổn định.",
@@ -668,6 +668,14 @@ window.QUIZ_DATA = [
       "(5) Có khả năng cảm ứng và vận động.",
       "(6) Thường xuyên trao đổi chất với môi trường.",
       "Giải thích: (2) sai vì không đúng với đặc điểm chung của các cấp tổ chức sống."
+    ],
+    "explanation": "1,3,4,5,6",
+    "correctItems": [
+      1,
+      3,
+      4,
+      5,
+      6
     ]
   },
   {
@@ -684,8 +692,10 @@ window.QUIZ_DATA = [
       "(3) Cảm ứng",
       "(4) Có khả năng tự điều chỉnh",
       "(5) Thích nghi với môi trường sống",
-      "Các cấp độ tổ chức sống cơ bản có cấu trúc ổn định và có khả năng thực hiện được các chức năng sống cơ bản như trao đổi chất và chuyển hoá năng lượng, sinh trưởng và phát triển, sinh sản, cảm ứng, có khả năng tự điều chỉnh, thích nghi với môi trường sống một cách độc lập."
-    ]
+      "Các cấp độ tổ chức sống cơ bản có cấu trúc ổn định và có khả năng thực hiện được các chức năng sống cơ bản như trao đổi chất và chuyển hoá năng lượng, sinh trưởng và phát triển, sinh sản, cảm ứng, có khả năng tự điều chỉnh, thích nghi với môi trường sống một cách độc lập."
+    ],
+    "explanation": "",
+    "correctItems": []
   },
   {
     "id": "100",
@@ -693,13 +703,19 @@ window.QUIZ_DATA = [
     "type": "short",
     "question": "Câu 3: Cho các ví dụ sau đây có bao nhiêu ví dụ đang đề cập đến khả năng tự điều chỉnh của cấp độ tổ chức sống?",
     "images": [],
-    "answer": "3 (Ví dụ thể hiện khả năng tự điều chỉnh của cấp độ tổ chức sống là: (1), (2), (3))",
+    "answer": "3",
     "details": [
       "(1) Khi môi trường sống không cung cấp đủ thức ăn, nơi ở thì các động vật sống thành đàn có xu hướng di cư và phân đàn.",
       "(2) Khi cây mọc dày đặc, thiếu ánh sáng thường có hiện tượng tỉa cành tự nhiên.",
       "(3) Khi hoạt động thể dục thể thao mạnh, cơ thể có biểu hiện như tim đập nhanh, hơi thở gấp, toát mồ hôi nhiều,...",
       "(4) Các loài sâu ăn lá thường có màu xanh giống như màu của lá cây.",
       "(4) Sai. Các loài sâu ăn lá thường có màu xanh giống như màu của lá cây là ví dụ thể hiện khả năng liên tục tiến hóa của thế giới sống."
+    ],
+    "explanation": "Ví dụ thể hiện khả năng tự điều chỉnh của cấp độ tổ chức sống là: (1), (2), (3)",
+    "correctItems": [
+      1,
+      2,
+      3
     ]
   },
   {
@@ -717,6 +733,15 @@ window.QUIZ_DATA = [
       "(5) Vận động",
       "(6) Tự điều chỉnh và thích nghi",
       "Giải thích: Tế bào thực hiện những hoạt động sống cơ bản: trao đổi vật chất và chuyển hóa năng lượng, sinh trưởng và phát triển, sinh sản, cảm ứng, vận động, tự điều chỉnh và thích nghi."
+    ],
+    "explanation": "",
+    "correctItems": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
     ]
   },
   {
@@ -735,6 +760,15 @@ window.QUIZ_DATA = [
       "6. Nucleic acid",
       "Có 6 thành phần có cả nguyên tử và cấu trúc phân tử",
       "Có 2 thành phần là các nguyên tử như: III; V"
+    ],
+    "explanation": "",
+    "correctItems": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
     ]
   },
   {
@@ -748,7 +782,7 @@ window.QUIZ_DATA = [
       "assets/image10.png",
       "assets/image11.png"
     ],
-    "answer": "1 ( Ví dụ 3 )",
+    "answer": "1",
     "details": [
       "1. Khi nồng độ NaCl trong máu tăng do ăn nhiều muối, thận sẽ tăng cường bài xuất NaCl qua nưóc tiểu.",
       "2. Từng tế bào thần kinh chỉ có khả năng dẫn truyền xung thần kinh, nhưng tập hợp của 1012 tế bào thần kinh tạo nên bộ não của con người giúp con người có trí thông minh, tư duy và sáng tạo.",
@@ -756,8 +790,11 @@ window.QUIZ_DATA = [
       "4. Qua nghiên cứu cho thấy người và vượn người có quan hệ họ hàng với nhau.",
       "Ví dụ 1. Khả năng tự điều chỉnh",
       "Ví dụ 2. Cấu tạo theo nguyên tắc thứ bậc.",
-      "Ví dụ 4. Liên tục tiến hóa.",
-      "BÀI 5. CÁC PHÂN TỬ SINH HỌC"
+      "Ví dụ 4. Liên tục tiến hóa."
+    ],
+    "explanation": "Ví dụ 3",
+    "correctItems": [
+      3
     ]
   },
   {
@@ -920,7 +957,7 @@ window.QUIZ_DATA = [
       {
         "key": "A",
         "text": "C, H, O, N.",
-        "correct": true
+        "correct": false
       },
       {
         "key": "B",
@@ -930,7 +967,7 @@ window.QUIZ_DATA = [
       {
         "key": "C",
         "text": "C, H, O.",
-        "correct": false
+        "correct": true
       },
       {
         "key": "D",
@@ -938,7 +975,7 @@ window.QUIZ_DATA = [
         "correct": false
       }
     ],
-    "answer": "A"
+    "answer": "C"
   },
   {
     "id": "157",
@@ -1369,7 +1406,7 @@ window.QUIZ_DATA = [
     "statements": [
       {
         "text": "Protein được cấu tạo từ các đơn phân là amino acid.",
-        "answer": false
+        "answer": true
       },
       {
         "text": "Chức năng của protein không phụ thuộc vào các bậc cấu trúc của nó.",
@@ -1377,7 +1414,7 @@ window.QUIZ_DATA = [
       },
       {
         "text": "Trình tự các amino acid của protein có tính đặc thù và quyết định chức năng của protein.",
-        "answer": false
+        "answer": true
       },
       {
         "text": "Protein có chức năng lưu trữ, bảo quản và truyền đạt thông tin di truyền.",
@@ -1394,7 +1431,7 @@ window.QUIZ_DATA = [
     "statements": [
       {
         "text": "Cholesterol là thành phần quan trọng của màng tế bào.",
-        "answer": false
+        "answer": true
       },
       {
         "text": "Phospholipid là một loại chất béo đơn giản.",
@@ -1402,7 +1439,7 @@ window.QUIZ_DATA = [
       },
       {
         "text": "Carotenoid là nhóm sắc tố màu vàng cam ở thực vật có bản chất là một loại lipid..",
-        "answer": false
+        "answer": true
       },
       {
         "text": "Ở nhiệt độ phòng, mỡ ở trạng thái rắn do chứa các acid béo không no.",
@@ -1419,15 +1456,15 @@ window.QUIZ_DATA = [
     "statements": [
       {
         "text": "Được cấu tạo từ các nguyên tố C, H, O.",
-        "answer": false
+        "answer": true
       },
       {
         "text": "Cấu tạo theo nguyên tắc đa phân.",
-        "answer": false
+        "answer": true
       },
       {
         "text": "Đa số có vị ngọt, tan trong nước, một số có tính khử.",
-        "answer": false
+        "answer": true
       },
       {
         "text": "Các carbohydrate đều là polymer.",
@@ -1456,7 +1493,7 @@ window.QUIZ_DATA = [
       },
       {
         "text": "Các loại đường đa phổ biến ở sinh vật gồm tinh bột, cellulose, glycogen, chitin.",
-        "answer": false
+        "answer": true
       }
     ]
   },
@@ -1473,9 +1510,14 @@ window.QUIZ_DATA = [
       "III. Có bốn loại đơn phân: A, T, G, C.",
       "IV. Các đơn phân liên kết theo nguyên tắc bổ sung.",
       "V. Có liên kết phosphodiester trong cấu trúc phân tử.",
-      "* Đáp án: 4",
-      "* Hướng dẫn giải",
       "II, III, IV, V đúng"
+    ],
+    "explanation": "2,3,4,5",
+    "correctItems": [
+      2,
+      3,
+      4,
+      5
     ]
   },
   {
@@ -1491,9 +1533,12 @@ window.QUIZ_DATA = [
       "(3) DNA tế nào chất tồn tại từng cặp.",
       "(4) Có ở trong nhân và trong tế bào chất.",
       "Có bao nhiêu đặc điểm đúng khi nói về DNA?",
-      "* Đáp án: 2",
-      "* Hướng dẫn giải",
       "(2), (4) đúng"
+    ],
+    "explanation": "2,4",
+    "correctItems": [
+      2,
+      4
     ]
   },
   {
@@ -1508,9 +1553,13 @@ window.QUIZ_DATA = [
       "II. tRNA tham gia vận chuyển amino acid đến ribosome để tổng hợp protein.",
       "III. Phân tử tRNA có cấu trúc 3 thùy.",
       "IV. tRNA là 1 mạch polinucleotide.",
-      "* Đáp án: 3",
-      "* Hướng dẫn giải",
       "II, III, IV đúng"
+    ],
+    "explanation": "2,3,4",
+    "correctItems": [
+      2,
+      3,
+      4
     ]
   },
   {
@@ -1525,9 +1574,13 @@ window.QUIZ_DATA = [
       "II. Trên tRNA chỉ có một số đoạn liên kết theo nguyên tắc bổ sung.",
       "III. Ở tRNA có cấu tạo theo nguyên tắc bổ sung nên A bằng U, G bằng C.",
       "IV. Các cặp nitrogenous base liên kết bổ sung với nhau làm cho RNA dễ bị phân hủy.",
-      "* Đáp án: 3",
-      "* Hướng dẫn giải",
       "I, III, IV đúng"
+    ],
+    "explanation": "1,3,4",
+    "correctItems": [
+      1,
+      3,
+      4
     ]
   },
   {
@@ -1543,9 +1596,14 @@ window.QUIZ_DATA = [
       "I. DNA được cấu tạo từ 2 mạch đơn liên kết bổ sung với nhau bằng các liên kết hydrogen",
       "II. Mỗi nucleotide gồm 3 thành phẩn: gốc phosphate (-PO4 3-), đường deoxyribose (5 - carbon) và một nitrogenous base (base)",
       "III. Có bốn loại base là adenine (A), guanine (G), cytosine (C) và thymine (T). Các nucleotide chỉ khác nhau ở thành phẩn base",
-      "IV. Mỗi nucleotide có một phân tử đường 5-carbon.",
-      "* Đáp án: 4",
-      "* Hướng dẫn giải"
+      "IV. Mỗi nucleotide có một phân tử đường 5-carbon."
+    ],
+    "explanation": "",
+    "correctItems": [
+      1,
+      2,
+      3,
+      4
     ]
   },
   {
@@ -1562,10 +1620,13 @@ window.QUIZ_DATA = [
       "II. RNA thông tin (mRNA) không có liên kết hydrogen, được dùng làm khuôn để tổng hợp protein ở ribosome.",
       "III. RNA vận chuyển (tRNA), có liên kết hydrogen trên toàn phân tử, làm nhiệm vụ vận chuyển amino acid đến ribosome và tiến hành dịch mã.",
       "IV. RNA vận chuyển (tRNA) có một đầu 5’ để gắn amino acid và một đầu 3’ mang bộ ba đối mã.",
-      "* Đáp án: 2",
-      "* Hướng dẫn giải",
       "I. Đúng.",
       "II. Đúng."
+    ],
+    "explanation": "1,2",
+    "correctItems": [
+      1,
+      2
     ]
   },
   {
@@ -2137,7 +2198,7 @@ window.QUIZ_DATA = [
     "id": "356",
     "unit": "BÀI 8: TẾ BÀO NHÂN THỰC",
     "type": "tf",
-    "question": "Câu 2: Xác định phát biểu đúng – sai khi nói về lục lạp?",
+    "question": "Câu 2: Xác định phát biểu đúng – sai khi nói về lục lạp?",
     "images": [],
     "statements": [
       {
@@ -2221,6 +2282,12 @@ window.QUIZ_DATA = [
       "(3) Trong tế bào chất có hệ thống các bào quan.",
       "(4) Có hệ thống nội màng chia tế bào chất thành các xoang nhỏ.",
       "Có bao nhiêu đặc điểm chung của tế bào nhân thực, viết thành dãy số từ bé đến lớn?"
+    ],
+    "explanation": "",
+    "correctItems": [
+      2,
+      3,
+      4
     ]
   },
   {
@@ -2237,6 +2304,12 @@ window.QUIZ_DATA = [
       "(4) Có chứa hệ enzim làm nhiệm vụ tổng hợp lipit.",
       "(5) Có chứa hệ enzim làm nhiệm vụ tổng hợp protein.",
       "Trong các ý trên có mấy ý là đặc điểm chung của mạng lưới nội chất trơn và mạng lưới nội chất hạt?"
+    ],
+    "explanation": "1,2,3",
+    "correctItems": [
+      1,
+      2,
+      3
     ]
   },
   {
@@ -2247,8 +2320,17 @@ window.QUIZ_DATA = [
     "images": [],
     "answer": "2",
     "details": [
-      "1.Ti thể \t2. Lục lạp\t\t3. Chất nhiễm sắc",
-      "4. Nhân con\t\t5. Mạng lưới nội chất \t\t6. Không"
+      "1.Ti thể",
+      "2. Lục lạp",
+      "3. Chất nhiễm sắc",
+      "4. Nhân con",
+      "5. Mạng lưới nội chất",
+      "6. Không"
+    ],
+    "explanation": "3,4",
+    "correctItems": [
+      3,
+      4
     ]
   },
   {
@@ -2257,12 +2339,18 @@ window.QUIZ_DATA = [
     "type": "short",
     "question": "Câu 4: Màng sinh chất có bao nhiêu chức năng dưới đây?",
     "images": [],
-    "answer": "3 (2,3,4)",
+    "answer": "3",
     "details": [
       "1. Sinh tổng hợp protein để tiết ra ngoài",
       "2. Mang các dấu chuẩn đặc trưng cho tế bào",
       "3. Tiếp nhận và di truyền vào trong tế bào",
       "4. Thực hiện troa đổi chất giữa tế bào với môi trường"
+    ],
+    "explanation": "2,3,4",
+    "correctItems": [
+      2,
+      3,
+      4
     ]
   },
   {
@@ -2271,10 +2359,21 @@ window.QUIZ_DATA = [
     "type": "short",
     "question": "Câu 5: Có bao nhiêu bào quan sau đây có ở tế bào động vật và tế bào thực vật?",
     "images": [],
-    "answer": "4 (2,3,5,6)",
+    "answer": "4",
     "details": [
-      "1. Lục lạp.\t\t2. Không bào \t\t\t\t3. Ti thể.",
-      "4. Trung thể.\t\t5. Lưới nội chất\t\t\t6. Bộ Gongi"
+      "1. Lục lạp.",
+      "2. Không bào",
+      "3. Ti thể.",
+      "4. Trung thể.",
+      "5. Lưới nội chất",
+      "6. Bộ Gongi"
+    ],
+    "explanation": "2,3,5,6",
+    "correctItems": [
+      2,
+      3,
+      5,
+      6
     ]
   },
   {
@@ -2283,14 +2382,16 @@ window.QUIZ_DATA = [
     "type": "short",
     "question": "Câu 6: Có bao nhiêu phát biểu là đúng khi nói về đặc điểm khác nhau giữa ti thể và lục lạp?",
     "images": [],
-    "answer": "1 (3)",
+    "answer": "1",
     "details": [
       "1.Ti thể có màng kép còn lục lạp có màng đơn.",
       "2.Ti thể diễn ra sự tổng hợp ATP còn lục lạp không diễn ra sự tổng hợp ATP.",
-      "3. Ti thể có ở tế bào động vật và thực vật còn lục lạp chỉ có ở tế bào thực vật.",
-      "4. Ti thể có khả năng tự nhân lên còn lục lạp không có khả năng tự nhân lên.",
-      "Bài 10. TRAO ĐỔI CHẤT QUA MÀNG TẾ BÀO",
-      "Dạng 1: Trắc nghiệm nhiều lựa chọn"
+      "3. Ti thể có ở tế bào động vật và thực vật còn lục lạp chỉ có ở tế bào thực vật.",
+      "4. Ti thể có khả năng tự nhân lên còn lục lạp không có khả năng tự nhân lên."
+    ],
+    "explanation": "3",
+    "correctItems": [
+      3
     ]
   },
   {
@@ -2837,7 +2938,7 @@ window.QUIZ_DATA = [
     "id": "473",
     "unit": "Bài 10. TRAO ĐỔI CHẤT QUA MÀNG TẾ BÀO",
     "type": "tf",
-    "question": "Câu 1. Một tế bào nhân tạo có màng bán thấm và chứa dung dịch lỏng (0,03M saccharose; 0,02M glucose) được ngâm vào cốc chứa loại dung dịch (0,01M saccharose; 0,01M glucose; 0,01M fructose). Màng bán thấm chỉ cho nước và đường đơn đi qua nhưng không cho đường đôi đi qua. Phát biểu nào sau đây là đúng -  sai về chiều vận chuyển các chất?",
+    "question": "Câu 1. Một tế bào nhân tạo có màng bán thấm và chứa dung dịch lỏng (0,03M saccharose; 0,02M glucose) được ngâm vào cốc chứa loại dung dịch (0,01M saccharose; 0,01M glucose; 0,01M fructose). Màng bán thấm chỉ cho nước và đường đơn đi qua nhưng không cho đường đôi đi qua. Phát biểu nào sau đây là đúng -  sai về chiều vận chuyển các chất?",
     "images": [],
     "statements": [
       {
@@ -2862,7 +2963,7 @@ window.QUIZ_DATA = [
     "id": "478",
     "unit": "Bài 10. TRAO ĐỔI CHẤT QUA MÀNG TẾ BÀO",
     "type": "tf",
-    "question": "Câu 2. Thường xuyên ngậm nước muối loãng sẽ hạn chế được bệnh viêm họng, sâu răng. Giải thích nào dưới đây đúng – sai?",
+    "question": "Câu 2. Thường xuyên ngậm nước muối loãng sẽ hạn chế được bệnh viêm họng, sâu răng. Giải thích nào dưới đây đúng – sai?",
     "images": [],
     "statements": [
       {
@@ -2893,10 +2994,6 @@ window.QUIZ_DATA = [
     ],
     "statements": [
       {
-        "text": "Mỗi nhận định sau đây là Đúng hay Sai?",
-        "answer": false
-      },
-      {
         "text": "Màng sinh chất được cấu tạo từ 2 lớp protein và 1 lớp phospholipid.",
         "answer": false
       },
@@ -2907,6 +3004,10 @@ window.QUIZ_DATA = [
       {
         "text": "Các chất có kích thước nhỏ, không phân cực được vận chuyển qua màng theo phương thức ở hình (2).",
         "answer": false
+      },
+      {
+        "text": "Việc lọc ure trong máu ở thận là quá trình vận chuyển ở hình số (2).",
+        "answer": true
       }
     ]
   },
@@ -2920,10 +3021,6 @@ window.QUIZ_DATA = [
     ],
     "statements": [
       {
-        "text": "Mỗi phát biểu sau đây Đúng hay Sai?",
-        "answer": false
-      },
-      {
         "text": "(1), (2) là vận chuyển thụ động, (3) là vận chuyển chủ động.",
         "answer": true
       },
@@ -2934,6 +3031,10 @@ window.QUIZ_DATA = [
       {
         "text": "Ở hình thức (3) tiêu tốn năng lượng ATP và cần có sự biến dạng của màng sinh chất.",
         "answer": false
+      },
+      {
+        "text": "Khi ngâm sấu, đường từ bên ngoài đi vào trong quả sấu theo con đường số (3).",
+        "answer": false
       }
     ]
   },
@@ -2941,11 +3042,22 @@ window.QUIZ_DATA = [
     "id": "498",
     "unit": "Bài 10. TRAO ĐỔI CHẤT QUA MÀNG TẾ BÀO",
     "type": "short",
-    "question": "Câu 1. Cho các phương thức vận chuyển các chất sau:\n(1) Khuếch tán trực tiếp qua lớp kép phospholipid.\n(2) Khuếch tán qua kênh protein xuyên màng.\n(3) Nhờ sự biến dạng của màng tế bào.\n(4) Nhờ kênh protein đặc hiệu và tiêu hao ATP.",
+    "question": "Câu 1. Cho các phương thức vận chuyển các chất sau:",
     "images": [],
     "answer": "4",
     "details": [
+      "(1) Khuếch tán trực tiếp qua lớp kép phospholipid.",
+      "(2) Khuếch tán qua kênh protein xuyên màng.",
+      "(3) Nhờ sự biến dạng của màng tế bào.",
+      "(4) Nhờ kênh protein đặc hiệu và tiêu hao ATP.",
       "Trong các phương thức trên, có mấy phương thức để đưa chất tan vào trong màng tế bào?"
+    ],
+    "explanation": "",
+    "correctItems": [
+      1,
+      2,
+      3,
+      4
     ]
   },
   {
@@ -2954,10 +3066,23 @@ window.QUIZ_DATA = [
     "type": "short",
     "question": "Câu 2. Những chất nào sau đây không khuếch tán trực tiếp qua màng sinh chất?",
     "images": [],
-    "answer": "5 (1, 3, 4, 5, 7).",
+    "answer": "5",
     "details": [
-      "(1) Nước, \t(2) khí NO, \t\t(3) Ba2+, \t\t\t(4) Na+",
-      "(5) glucose, \t\t\t(6) O2, \t\t\t\t(7) saccharose."
+      "(1) Nước,",
+      "(2) khí NO,",
+      "(3) Ba2+,",
+      "(4) Na+",
+      "(5) glucose,",
+      "(6) O2,",
+      "(7) saccharose."
+    ],
+    "explanation": "1, 3, 4, 5, 7",
+    "correctItems": [
+      1,
+      3,
+      4,
+      5,
+      7
     ]
   },
   {
@@ -2972,6 +3097,12 @@ window.QUIZ_DATA = [
       "2. Cần sự tham gia của protein vận chuyển (bơm protein).",
       "3. Phụ thuộc vào nồng độ chất tan bên ngoài và bên trong tế bào.",
       "4. Vận chuyển các chất ngược chiều gradient nồng độ"
+    ],
+    "explanation": "",
+    "correctItems": [
+      1,
+      2,
+      4
     ]
   },
   {
@@ -2986,6 +3117,10 @@ window.QUIZ_DATA = [
       "(2) Vận chuyển ngược chiều nồng độ, năng lượng ATP, protein đặc hiệu",
       "(3) Năng lượng ATP, lớp kép phospholipid, protein xuyên màng",
       "Nhóm thông tin số mấy liên quan đến quá trình vận chuyển chủ động?"
+    ],
+    "explanation": "",
+    "correctItems": [
+      2
     ]
   },
   {
@@ -2994,8 +3129,10 @@ window.QUIZ_DATA = [
     "type": "short",
     "question": "Câu 5. Cho các chất: CO2 , H2O , Na +, glucose. Có bao nhiêu chất được vận chuyển trực tiếp qua lớp phospholipid kép?",
     "images": [],
-    "answer": "1 (CO2)",
-    "details": []
+    "answer": "1",
+    "details": [],
+    "explanation": "CO2",
+    "correctItems": []
   },
   {
     "id": "519",
@@ -3005,9 +3142,15 @@ window.QUIZ_DATA = [
     "images": [],
     "answer": "1",
     "details": [
-      "(1) khuếch tán qua lớp kép photpholipit\t\t(2) nhờ sự biến dạng của màng tế bào",
-      "(3) nhờ kênh protein đặc biệt\t\t\t(4) vận chuyển chủ động",
+      "(1) khuếch tán qua lớp kép photpholipit",
+      "(2) nhờ sự biến dạng của màng tế bào",
+      "(3) nhờ kênh protein đặc biệt",
+      "(4) vận chuyển chủ động",
       "Chất  CO2 và O2 đi qua màng tế bào bằng phương thức số mấy?"
+    ],
+    "explanation": "",
+    "correctItems": [
+      1
     ]
   }
 ];

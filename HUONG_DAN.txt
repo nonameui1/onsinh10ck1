@@ -1,19 +1,28 @@
-WEBSITE ÔN TẬP SINH HỌC
+WEBSITE ÔN TẬP SINH HỌC – BẢN ĐÃ CẬP NHẬT
 
-1. Mở index.html để chạy thử, hoặc mở thư mục này bằng VS Code và chạy Live Server.
-2. Để đưa lên Netlify: giải nén ZIP, kéo toàn bộ nội dung thư mục su10_quiz_sinh_hoc (hoặc thư mục đã giải nén) vào Netlify Drop.
-3. Website có 4 bài:
-   - Bài 3: Các cấp độ tổ chức của thế giới sống
-   - Bài 5: Các phân tử sinh học
-   - Bài 8: Tế bào nhân thực
-   - Bài 10: Trao đổi chất qua màng tế bào
-4. Dữ liệu gồm 74 câu trắc nghiệm, 16 câu đúng-sai và 24 câu trả lời ngắn.
-5. Đáp án trắc nghiệm/đúng-sai được lấy theo phần gạch chân trong file Word. Với câu trả lời ngắn, dùng dòng "Đáp án" trong tài liệu. Một câu trắc nghiệm không có đáp án gạch chân trong tài liệu sẽ không được tính điểm.
-6. Hình ảnh gốc trong tài liệu được giữ lại ở các câu có hình. Những câu không có hình minh họa trong file sẽ hiển thị nội dung dạng chữ, không tự thêm hình không liên quan.
-7. Mở ảnh trong câu hỏi để xem phóng to.
+Cách chạy:
+1. Mở index.html để chạy thử, hoặc mở thư mục bằng VS Code và dùng Live Server.
+2. Đưa lên Netlify: giải nén ZIP, kéo toàn bộ thư mục on_tap_sinh_hoc vào Netlify Drop.
 
+Dữ liệu:
+- 74 câu trắc nghiệm nhiều lựa chọn.
+- 16 nhóm câu hỏi đúng – sai (4 ý mỗi nhóm).
+- 24 câu trả lời ngắn.
+- Giữ nguyên các hình ảnh gốc được gắn với câu hỏi từ phiên bản website trước.
 
-CHỨC NĂNG TRỘN CÂU HỎI
-- Tích chọn “Trộn câu hỏi ngẫu nhiên” ở thanh công cụ để xáo trộn thứ tự câu hỏi trong phạm vi bộ lọc hiện tại.
-- Bỏ tích để trở về thứ tự câu hỏi trong đề cương.
-- Khi bật/tắt trộn hoặc thay đổi bộ lọc, lượt làm bài được bắt đầu lại; hình ảnh và đáp án vẫn gắn đúng với từng câu hỏi.
+Quy tắc đáp án theo file Word mới:
+- Trắc nghiệm nhiều lựa chọn: đáp án là phương án được gạch chân.
+- Đúng – sai: ý được gạch chân là Đúng; ý không gạch chân là Sai.
+- Trả lời ngắn: chỉ lấy chữ số in đậm ngay sau cụm “Đáp án”. Phần trong ngoặc được đưa sang mục “Chú thích trong ngoặc của đề”, không ghép vào đáp án.
+- Các mục được liệt kê trong ngoặc (ví dụ 1,3,4) hoặc được gạch chân trong phần liệt kê sẽ được đánh dấu “Đúng” sau khi kiểm tra đáp án.
+- Một câu trắc nghiệm không có phương án gạch chân trong file Word được để trống đáp án và không tính điểm; không tự suy đoán đáp án.
+
+Chức năng:
+- Trộn câu hỏi và trộn thứ tự các lựa chọn A/B/C/D độc lập.
+- Khi trộn đáp án, hệ thống vẫn giữ đúng liên kết giữa phương án, đáp án gốc và kết quả chấm.
+- Lưu câu làm sai trên trình duyệt để có thể bấm “Ôn câu sai”.
+- Khi làm đúng một câu trong chế độ ôn câu sai, câu đó được gỡ khỏi danh sách cần ôn.
+- Phần trả lời ngắn hiển thị các đề mục/dữ kiện trực tiếp, không giấu trong hộp gợi ý; đáp án số và chú thích được tách riêng.
+- Nhấp vào hình để phóng to.
+
+Lưu ý: Danh sách câu sai được lưu trên trình duyệt đang sử dụng (localStorage). Khi đổi thiết bị hoặc xóa dữ liệu trình duyệt, danh sách này không tự đồng bộ.

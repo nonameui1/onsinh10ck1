@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102b50"><title>Ôn tập Sinh học</title><link rel="stylesheet" href="style.css"></head>
+<body><header class="top"><div class="brand"><span class="logo">BIO</span><div><b>ÔN TẬP SINH HỌC</b><small>Đề cương ôn thi cuối kì</small></div></div><span class="tag">HỌC TẬP • LUYỆN TẬP</span></header>
+<main><section class="hero"><div><p class="eyebrow">KHO KIẾN THỨC SINH HỌC</p><h1>Học chắc kiến thức.<br><em>Luyện tập tự tin.</em></h1><p class="sub">Ôn tập theo đúng nội dung đề cương, kèm hình ảnh và sơ đồ gốc trong tài liệu.</p></div><div class="hero-art"><div class="orb">✦</div><span>SCIENCE<br>LEARNING</span></div></section>
+<section class="toolbar"><div class="filters"><label>Chủ đề<select id="unit"></select></label><label>Dạng câu hỏi<select id="kind"><option value="all">Tất cả dạng</option><option value="mc">Trắc nghiệm</option><option value="tf">Đúng – sai</option><option value="short">Trả lời ngắn</option></select></label>
+<label class="shuffle-toggle"><input type="checkbox" id="shuffleQuestions"> Trộn câu hỏi</label><label class="shuffle-toggle"><input type="checkbox" id="shuffleAnswers"> Trộn đáp án</label>
+<button id="reviewWrong" class="review-button" type="button">Ôn câu sai (0)</button></div><div class="mode"><button id="practice" class="active">Luyện tập</button><button id="exam">Kiểm tra</button></div></section>
+<section class="stats"><div><b id="total">0</b><span>Câu trong bộ lọc</span></div><div><b id="done">0</b><span>Đã làm</span></div><div><b id="score">—</b><span>Kết quả</span></div></section>
+<section class="quiz"><div class="qhead"><span id="counter">CÂU 1</span><div class="progress"><i id="bar"></i></div><span id="typeLabel">TRẮC NGHIỆM</span></div><article id="questionCard"></article><div class="nav"><button id="prev" class="secondary">← Trước</button><button id="check" class="primary">Kiểm tra đáp án</button><button id="next" class="primary">Câu tiếp →</button></div></section>
+<footer>Ôn tập Sinh học • Đáp án trắc nghiệm/đúng–sai theo phần gạch chân; trả lời ngắn theo số in đậm sau “Đáp án”.</footer></main><script src="data.js"></script><script src="app.js"></script></body></html>
